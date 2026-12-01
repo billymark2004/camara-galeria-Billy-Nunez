@@ -37,7 +37,8 @@
           "granularPermissions": [],
           "photosPermission": "Acceso a fotos para la práctica"
         }
-      ]
+      ],
+      "expo-video"
     ]
   }
 }
